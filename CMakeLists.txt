@@ -6,6 +6,10 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(SDL3 REQUIRED)
 
-add_executable(my_app main.cpp)
-target_link_libraries(my_app PRIVATE SDL3::SDL3)
+add_executable(rangi_audio 
+    src/main.cpp
+)
+
+target_include_directories(rangi_audio PRIVATE include)
+target_link_libraries(rangi_audio PRIVATE SDL3::SDL3)
 
